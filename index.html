@@ -6,7 +6,8 @@
   <meta name="theme-color" content="#102d26">
   <meta name="description" content="Sean’s Front Door: connect directly with Sean-Michael Kayga, Colorado Springs REALTOR® and Military Relocation Professional.">
   <title>Sean’s Front Door | Sean-Michael Kayga, REALTOR®</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=home-video">
+  <script src="hero-video.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -37,6 +38,8 @@
   <main id="main" tabindex="-1">
     <section class="hero" id="home" aria-labelledby="hero-title">
       <img class="hero-image" src="asset/Pikes Peak3.jpg" alt="" fetchpriority="high">
+      <video class="hero-video" data-src="video/Home1-web.mp4" muted loop playsinline
+             preload="none" aria-hidden="true" tabindex="-1"></video>
 
       <div class="container hero-content">
         <p class="eyebrow light-eyebrow">Colorado Springs &amp; the Pikes Peak region</p>
@@ -63,6 +66,8 @@
           Welcome to Sean’s Front Door.
           <span>A personal place to start.</span>
         </p>
+        <button class="video-toggle" type="button" hidden>Play background video</button>
+        <p class="video-status sr-only" role="status"></p>
       </div>
 
       <div class="hero-bottom">
